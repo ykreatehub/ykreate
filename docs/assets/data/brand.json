@@ -1,0 +1,53 @@
+{
+  "name": "YKREATE",
+  "tagline": "Practical tools for CAD, BIM and 3D work",
+  "description": "Focused tools and small workflow improvements for AutoCAD, Revit and Blender. Built to make everyday design work a little quicker and more consistent.",
+  "accent": "#2748d8",
+  "accentDark": "#8ea8ff",
+  "font": {
+    "family": "Manrope",
+    "url": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+  },
+  "nav": [
+    {
+      "label": "All tools",
+      "page": "tools.html"
+    }
+  ],
+  "sections": [
+    {
+      "id": "autocad",
+      "title": "AutoCAD",
+      "page": "autocad.html",
+      "description": "Drawing checks and drafting utilities that help catch avoidable errors and cut down repetitive work."
+    },
+    {
+      "id": "revit",
+      "title": "Revit",
+      "page": "revit.html",
+      "description": "Small BIM tools for model setup, documentation and everyday Revit tasks."
+    },
+    {
+      "id": "blender",
+      "title": "Blender",
+      "page": "blender.html",
+      "description": "Practical add-ons for modelling and other repeatable 3D tasks."
+    }
+  ],
+  "stores": {
+    "gumroad": "Gumroad",
+    "itchio": "itch.io"
+  },
+  "links": [],
+  "footer": "Tools for people who make things.",
+  "labels": {
+    "search": "Find a tool",
+    "all": "All",
+    "empty": "No matching tools. Try another search or clear the filter.",
+    "none": "Tools are being prepared. Check back soon.",
+    "toolsWord": "tools",
+    "toolWord": "tool",
+    "theme": "Switch theme",
+    "menu": "Menu"
+  }
+}

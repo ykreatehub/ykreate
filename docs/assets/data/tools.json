@@ -1,0 +1,21 @@
+[
+  {
+    "name": "DXF_QC",
+    "sections": [
+      "autocad"
+    ],
+    "tags": [
+      "DXF",
+      "AutoCAD",
+      "CNC",
+      "quality-checking",
+      "CAD"
+    ],
+    "price": "$5",
+    "featured": true,
+    "image": "assets/images/dxf_qc.png",
+    "description": "A desktop DXF quality-checking tool that detects common drawing errors such as open contours, duplicate geometry, overlapping entities and other geometry issues. Generate detailed QC reports and identify potential problems before CNC manufacturing.",
+    "gumroad": "https://ykreate.gumroad.com/l/dxf_qc",
+    "itchio": ""
+  }
+]

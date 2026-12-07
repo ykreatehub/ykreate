@@ -1,0 +1,92 @@
+{
+  "hero": {
+    "title": "Spend less time fixing drawings. More time designing.",
+    "text": "YKREATE makes focused tools for AutoCAD, Revit and Blender. From drawing quality checks to small workflow automations, each tool is built to solve a specific, everyday problem.",
+    "cta": {
+      "label": "Explore tools",
+      "href": "tools.html"
+    },
+    "cta2": {
+      "label": "How it works",
+      "href": "#how"
+    }
+  },
+  "stats": [
+    {
+      "value": "{tools}",
+      "label": "listed tools"
+    },
+    {
+      "value": "{sections}",
+      "label": "supported applications"
+    },
+    {
+      "value": "2",
+      "label": "marketplaces"
+    }
+  ],
+  "softwareTitle": "Choose your software",
+  "offeringsTitle": "Useful tools. No unnecessary complexity.",
+  "offerings": [
+    {
+      "icon": "target",
+      "title": "Made for a clear task",
+      "text": "Every tool starts with a specific job. You can see what it does before you install it."
+    },
+    {
+      "icon": "pen",
+      "title": "Built around real workflows",
+      "text": "Designed with practical drafting, modelling and documentation tasks in mind."
+    },
+    {
+      "icon": "code",
+      "title": "Straightforward to use",
+      "text": "Clear instructions and a focused workflow. No oversized software to learn."
+    },
+    {
+      "icon": "bag",
+      "title": "Know what you’re getting",
+      "text": "Each listing explains its purpose, supported software and availability."
+    }
+  ],
+  "featuredTitle": "Tools to explore",
+  "stepsTitle": "Find the right tool",
+  "steps": [
+    {
+      "title": "Choose your software",
+      "text": "Start with AutoCAD, Revit or Blender."
+    },
+    {
+      "title": "Check the details",
+      "text": "Read what the tool does, what it supports and whether it fits your workflow."
+    },
+    {
+      "title": "Get the tool",
+      "text": "When a tool is released, use its listing to access the download and installation notes."
+    }
+  ],
+  "faqTitle": "A few things you may want to know",
+  "faq": [
+    {
+      "q": "Which software versions are supported?",
+      "a": "Supported versions will be listed on each tool’s page. Check the listing before downloading."
+    },
+    {
+      "q": "Are the tools ready to download?",
+      "a": "Some projects are still in development. Availability will be clearly stated on each listing; only released tools will include a download link."
+    },
+    {
+      "q": "Can I suggest a tool or workflow problem?",
+      "a": "Yes. A useful suggestion explains the software you use, the task you repeat and what makes it difficult. Get in touch through the contact details published with a release."
+    },
+    {
+      "q": "Will tools receive updates?",
+      "a": "Any update information will be shared with the relevant tool and its download listing."
+    }
+  ],
+  "cta": {
+    "title": "Have a repetitive task slowing you down?",
+    "label": "Explore the tools",
+    "href": "tools.html"
+  }
+}
