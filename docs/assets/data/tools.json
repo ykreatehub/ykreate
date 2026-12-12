@@ -56,7 +56,7 @@
       "stylized-assets"
     ],
     "price": "$5",
-    "featured": false,
+    "featured": true,
     "image": "assets/images/blendvoxel.png",
     "description": "A voxel modeling workspace inside Blender 3.6. Build on an interactive grid with customizable dimensions, work layer by layer in XY, XZ or YZ orientation, and place or erase voxels with Single, Square and Circle brushes. Voxelize any mesh using a proximity threshold, convert voxel instances into real editable meshes, and join or merge voxels to optimize. Ideal for voxel artists, stylized asset creators and game dev prototyping.",
     "gumroad": "",
