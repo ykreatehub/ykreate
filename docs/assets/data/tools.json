@@ -17,5 +17,27 @@
     "description": "A desktop DXF quality-checking tool that detects common drawing errors such as open contours, duplicate geometry, overlapping entities and other geometry issues. Generate detailed QC reports and identify potential problems before CNC manufacturing.",
     "gumroad": "https://ykreate.gumroad.com/l/dxf_qc",
     "itchio": ""
+  },
+  {
+    "name": "BLENDIRECTOR",
+    "sections": [
+      "blender"
+    ],
+    "tags": [
+      "Blender",
+      "Blender 3.6",
+      "add-on",
+      "motion-graphics",
+      "infographics",
+      "explainer-video",
+      "scene-templates",
+      "video-automation"
+    ],
+    "price": "$5",
+    "featured": true,
+    "image": "assets/images/blendirector.png",
+    "description": "A Blender 3.6 add-on that turns your scenes into reusable video templates. Pick presets, assign your objects, type your subtitles and click Build: camera cuts, timing and subtitles are assembled automatically. Includes 41 starter presets (Intro, Overall, Outro), a MasterTemplate.blend for making your own presets, multiple object slots per scene, and timing that follows your text.",
+    "gumroad": "",
+    "itchio": "https://ykreate.itch.io/blendirector-reusable-scene-templates-instant-videos-blender-36-add-on"
   }
 ]
