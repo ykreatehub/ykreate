@@ -39,5 +39,27 @@
     "description": "A Blender 3.6 add-on that turns your scenes into reusable video templates. Pick presets, assign your objects, type your subtitles and click Build: camera cuts, timing and subtitles are assembled automatically. Includes 41 starter presets (Intro, Overall, Outro), a MasterTemplate.blend for making your own presets, multiple object slots per scene, and timing that follows your text.",
     "gumroad": "",
     "itchio": "https://ykreate.itch.io/blendirector-reusable-scene-templates-instant-videos-blender-36-add-on"
+  },
+  {
+    "name": "BLENDVOXEL",
+    "sections": [
+      "blender"
+    ],
+    "tags": [
+      "Blender",
+      "Blender 3.6",
+      "add-on",
+      "voxel",
+      "voxel-art",
+      "3D-modeling",
+      "game-dev",
+      "stylized-assets"
+    ],
+    "price": "$5",
+    "featured": false,
+    "image": "assets/images/blendvoxel.png",
+    "description": "A voxel modeling workspace inside Blender 3.6. Build on an interactive grid with customizable dimensions, work layer by layer in XY, XZ or YZ orientation, and place or erase voxels with Single, Square and Circle brushes. Voxelize any mesh using a proximity threshold, convert voxel instances into real editable meshes, and join or merge voxels to optimize. Ideal for voxel artists, stylized asset creators and game dev prototyping.",
+    "gumroad": "",
+    "itchio": "https://ykreate.itch.io/blendvoxel"
   }
 ]
