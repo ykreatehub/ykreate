@@ -61,5 +61,26 @@
     "description": "A voxel modeling workspace inside Blender 3.6. Build on an interactive grid with customizable dimensions, work layer by layer in XY, XZ or YZ orientation, and place or erase voxels with Single, Square and Circle brushes. Voxelize any mesh using a proximity threshold, convert voxel instances into real editable meshes, and join or merge voxels to optimize. Ideal for voxel artists, stylized asset creators and game dev prototyping.",
     "gumroad": "",
     "itchio": "https://ykreate.itch.io/blendvoxel"
+  },
+  {
+    "name": "TagSentry",
+    "sections": [
+      "autocad"
+    ],
+    "tags": [
+      "Autolisp",
+      "AutoCAD",
+      "Block Attributes",
+      "quality-checking",
+      "fire alarm",
+      "elv",
+      "CAD"
+    ],
+    "price": "$2",
+    "featured": true,
+    "image": "assets/images/TagSentry.png",
+    "description": "Find missing and duplicate block attributes before your drawing goes out.",
+    "gumroad": "https://ykreate.gumroad.com/l/mftre",
+    "itchio": ""
   }
 ]
